@@ -18,51 +18,51 @@ export const pageContent = {
   home: {
     source: "prosig-home.html",
     route: "/",
-    title: "ProSig Limited | GPS Tracking & Fleet Management",
+    title: "ProSig Limited | Vehicle, Car Hire & Property Services",
     description:
-      "ProSig Limited provides GPS vehicle tracking, fleet management, and automotive security solutions for businesses and individuals in Kenya.",
+      "ProSig Limited offers car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management in Kenya.",
   },
   about: {
     source: "prosig-about.html",
     route: "/about-us/",
     title: "About Us",
     description:
-      "Learn about ProSig Limited, its mission, values, and approach to vehicle security and fleet management.",
+      "Learn about ProSig Limited and its vehicle styling, protection, car hire, and real estate management services.",
   },
   services: {
     source: "prosig-services.html",
     route: "/services/",
     title: "Services",
     description:
-      "Explore GPS vehicle tracking, fleet management, fuel and axle monitoring, dashcams, alarms, and automotive security services from ProSig.",
+      "Explore car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management from ProSig.",
   },
   industries: {
     source: "prosig-industries.html",
     route: "/industries-served/",
     title: "Industries Served",
     description:
-      "GPS tracking and fleet solutions for transport, construction, security, institutions, agriculture, and private vehicle owners.",
+      "Services for vehicle owners, car hire customers, businesses, and residential and commercial property owners.",
   },
   why: {
     source: "prosig-why.html",
     route: "/why-choose-prosig/",
     title: "Why Choose ProSig",
     description:
-      "Discover ProSig's experienced team, user-friendly tracking systems, tailored solutions, and focus on integrity and customer satisfaction.",
+      "Discover ProSig's approach to car styling, vehicle care, car hire, real estate management, and customer service.",
   },
   faqs: {
     source: "prosig-faqs.html",
     route: "/faqs/",
     title: "FAQs",
     description:
-      "Answers to common questions about ProSig GPS tracking devices, installation, fleet monitoring, privacy, and support.",
+      "Answers to common questions about car wrapping, car tints, paint protection film, key programming, car hire, and property management.",
   },
   contact: {
     source: "prosig-contact.html",
     route: "/contact-us/",
     title: "Contact Us",
     description:
-      "Contact ProSig Limited in Nairobi for GPS tracking, fleet management, and automotive security enquiries.",
+      "Contact ProSig Limited in Nairobi about car wrapping, car tints, paint protection film, key programming, car hire, and real estate management.",
   },
 } as const;
 
@@ -72,6 +72,9 @@ function prepareMarkup(markup: string): string {
   const prepared = markup
     .replace(/<!--([\s\S]*?)-->/g, "")
     .replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi, "")
+    .replace(/\/assets\/images\/([a-z0-9_.-]+)/gi, (_match, filename: string) =>
+      sitePath(`/assets/images/${filename}`),
+    )
     .replace(
       /https?:\/\/(?:drwashlaundromats\.co\.ke|afripixelprojects\.com)\/prosig\/wp-content\/uploads\/2026\/08\/([^\s"')]+)/gi,
       (_match, filename: string) => {

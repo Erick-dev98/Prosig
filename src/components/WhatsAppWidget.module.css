@@ -1,6 +1,6 @@
 .widget {
   position: fixed;
-  left: 20px;
+  right: 20px;
   bottom: calc(20px + env(safe-area-inset-bottom));
   z-index: 9998;
   font-family: var(--font-rubik), Arial, Helvetica, sans-serif;
@@ -60,7 +60,7 @@
 
 .panel {
   position: absolute;
-  left: 0;
+  right: 0;
   bottom: 76px;
   display: flex;
   width: min(360px, calc(100vw - 32px));
@@ -281,7 +281,7 @@
 
 @media (max-width: 480px) {
   .widget {
-    left: 14px;
+    right: 14px;
     bottom: calc(14px + env(safe-area-inset-bottom));
   }
 

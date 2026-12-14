@@ -135,7 +135,7 @@ export function WhatsAppWidget() {
               </svg>
             </button>
           </form>
-          <p className={styles.footerNote}>Opens WhatsApp in a new tab</p>
+
         </section>
       ) : null}
 

@@ -16,11 +16,11 @@ const rubik = Rubik({
 export const metadata: Metadata = {
   metadataBase: SITE_URL ? new URL(SITE_URL) : undefined,
   title: {
-    default: "ProSig Limited | GPS Tracking & Fleet Management",
+    default: "ProSig Limited | Vehicle, Car Hire & Property Services",
     template: "%s | ProSig Limited",
   },
   description:
-    "ProSig Limited provides GPS vehicle tracking, fleet management, and automotive security solutions for businesses and individuals in Kenya.",
+    "ProSig Limited offers car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management in Kenya.",
   robots: {
     index: allowIndexing,
     follow: allowIndexing,
@@ -28,16 +28,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "ProSig Limited",
-    title: "ProSig Limited | GPS Tracking & Fleet Management",
+    title: "ProSig Limited | Vehicle, Car Hire & Property Services",
     description:
-      "GPS vehicle tracking, fleet management, and automotive security solutions for businesses and individuals in Kenya.",
+      "Car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management in Kenya.",
     ...(SITE_URL ? { url: SITE_URL } : {}),
   },
   twitter: {
     card: "summary_large_image",
-    title: "ProSig Limited | GPS Tracking & Fleet Management",
+    title: "ProSig Limited | Vehicle, Car Hire & Property Services",
     description:
-      "GPS vehicle tracking, fleet management, and automotive security solutions for businesses and individuals in Kenya.",
+      "Car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management in Kenya.",
   },
 };
 

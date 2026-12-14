@@ -7,6 +7,11 @@ export function ContactFormController() {
     const form = document.querySelector<HTMLFormElement>("#prosig-contact-form");
     if (!form) return;
     const contactForm = form;
+    const service = new URLSearchParams(window.location.search).get("service");
+    const serviceField = contactForm.querySelector<HTMLSelectElement>("#prosig-contact-subject");
+    if (service && serviceField && Array.from(serviceField.options).some((option) => option.value === service)) {
+      serviceField.value = service;
+    }
 
     function handleSubmit(event: SubmitEvent) {
       event.preventDefault();

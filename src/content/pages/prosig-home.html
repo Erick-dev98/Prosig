@@ -1,313 +1,87 @@
-<!--
-  ProSig — Home Page
-  ==================
-  INSTALL:
-  1. Pages → Add New → Title: "Home"
-  2. Page Options → Page Title → **Disable** (removes theme "Home" banner)
-  3. Page Options → Header/Footer → **Inherit**
-  4. Edit with Elementor → Full Width section → HTML widget (0 padding)
-  5. Paste this entire file → Publish
-  6. Settings → Reading → set Home as homepage
-
-  Dev: https://drwashlaundromats.co.ke/prosig/
--->
-
 <div class="prosig-page prosig-page--home">
-
-  <!-- ═══════════ HERO ═══════════ -->
-  <section class="prosig-home-hero" aria-label="Welcome">
-    <div class="prosig-home-hero__bg" style="background-image: url('https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/home-hero-fleet-truck-wireframe-tracking.jpeg');"></div>
+  <section class="prosig-home-hero" id="prosig-home-hero" role="region" aria-roledescription="carousel" aria-label="Welcome to ProSig">
+    <div class="prosig-home-hero__bg" data-hero-slide data-active="true" aria-hidden="true" style="background-image: url('/assets/images/home-hero-vehicle.jpg');"></div>
+    <div class="prosig-home-hero__bg" data-hero-slide data-active="false" aria-hidden="true" style="background-image: url('/assets/images/home-hero-property.jpg');"></div>
     <div class="prosig-home-hero__overlay"></div>
-    <div class="prosig-home-hero__inner">
-      <div class="prosig-home-hero__content">
-      <p class="prosig-home-hero__eyebrow">GPS Tracking &amp; Fleet Management</p>
-      <h1 class="prosig-home-hero__title">Smarter, Safer &amp; More Connected Automotive Security</h1>
-      <p class="prosig-home-hero__text">
-        ProSig Limited delivers reliable GPS vehicle tracking, fleet management, and asset protection solutions for businesses, institutions, and individual vehicle owners across Kenya.
-      </p>
-      <div class="prosig-home-hero__actions">
-        <a href="/prosig/contact-us/" class="prosig-btn prosig-btn--primary">Get a Free Quote</a>
-        <a href="/prosig/services/" class="prosig-btn prosig-btn--outline">Explore Services</a>
-      </div>
-      </div>
+    <div class="prosig-home-hero__inner"><div class="prosig-home-hero__content">
+      <p class="prosig-home-hero__eyebrow">Vehicle Styling &amp; Property Services</p>
+      <h1 class="prosig-home-hero__title">Care for Your Car. Support for Your Property.</h1>
+      <p class="prosig-home-hero__text">ProSig Limited offers car wrapping, car tints, paint protection film, lost key programming, car hire, and real estate management in Kenya.</p>
+      <div class="prosig-home-hero__actions"><a href="/prosig/contact-us/" class="prosig-btn prosig-btn--primary">Get a Quote</a><a href="/prosig/services/" class="prosig-btn prosig-btn--outline">Explore Services</a></div>
+    </div></div>
+    <div class="prosig-home-hero__controls" role="group" aria-label="Choose hero image">
+      <button class="prosig-home-hero__control" type="button" data-hero-slide-to="0" aria-label="Show vehicle image" aria-pressed="true"></button>
+      <button class="prosig-home-hero__control" type="button" data-hero-slide-to="1" aria-label="Show Nairobi property image" aria-pressed="false"></button>
     </div>
   </section>
 
-  <!-- ═══════════ TRUST BAR ═══════════ -->
-  <section class="prosig-home-trust" aria-label="Key highlights">
-    <div class="prosig-container">
-      <ul class="prosig-home-trust__grid">
-        <li class="prosig-home-trust__item">
-          <span class="prosig-home-trust__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 3L14.5 8.5L20.5 9.3L16.2 13.4L17.3 19.4L12 16.7L6.7 19.4L7.8 13.4L3.5 9.3L9.5 8.5L12 3Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <strong class="prosig-home-trust__title">Industry Experience</strong>
-          <span class="prosig-home-trust__label">Built on many years in automotive security</span>
-        </li>
-        <li class="prosig-home-trust__item">
-          <span class="prosig-home-trust__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 21C12 21 19 14.5 19 9.5C19 6.5 16.5 4 12 4C7.5 4 5 6.5 5 9.5C5 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
-              <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.75"/>
-            </svg>
-          </span>
-          <strong class="prosig-home-trust__title">Real-Time Tracking</strong>
-          <span class="prosig-home-trust__label">Live location monitoring and alerts</span>
-        </li>
-        <li class="prosig-home-trust__item">
-          <span class="prosig-home-trust__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-              <circle cx="9" cy="7" r="2" fill="currentColor"/>
-              <circle cx="15" cy="12" r="2" fill="currentColor"/>
-              <circle cx="11" cy="17" r="2" fill="currentColor"/>
-            </svg>
-          </span>
-          <strong class="prosig-home-trust__title">Tailored Solutions</strong>
-          <span class="prosig-home-trust__label">Customised to your preferences and needs</span>
-        </li>
-        <li class="prosig-home-trust__item">
-          <span class="prosig-home-trust__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M3 9.5L12 4L21 9.5V20C21 20.6 20.6 21 20 21H4C3.4 21 3 20.6 3 20V9.5Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
-              <path d="M9 21V12H15V21" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <strong class="prosig-home-trust__title">B2B &amp; Installation</strong>
-          <span class="prosig-home-trust__label">GPS supply and professional setup</span>
-        </li>
+  <section class="prosig-home-trust" aria-label="Key highlights"><div class="prosig-container"><ul class="prosig-home-trust__grid">
+    <li class="prosig-home-trust__item"><span class="prosig-home-trust__icon" aria-hidden="true">&#127912;</span><strong class="prosig-home-trust__title">Vehicle Styling</strong><span class="prosig-home-trust__label">Car wrapping and window tint</span></li>
+    <li class="prosig-home-trust__item"><span class="prosig-home-trust__icon" aria-hidden="true">&#10024;</span><strong class="prosig-home-trust__title">Paint Care</strong><span class="prosig-home-trust__label">Paint protection film enquiries</span></li>
+    <li class="prosig-home-trust__item"><span class="prosig-home-trust__icon" aria-hidden="true">&#128273;</span><strong class="prosig-home-trust__title">Key Programming</strong><span class="prosig-home-trust__label">Support for lost car keys</span></li>
+    <li class="prosig-home-trust__item"><span class="prosig-home-trust__icon" aria-hidden="true">&#127968;</span><strong class="prosig-home-trust__title">Car Hire &amp; Property</strong><span class="prosig-home-trust__label">Vehicle hire and real estate management</span></li>
+  </ul></div></section>
+
+  <section class="prosig-home-about" aria-labelledby="home-about-heading"><div class="prosig-container prosig-home-about__grid">
+    <div class="prosig-home-about__media"><img src="/assets/images/service-car-wrapping.jpg" alt="Technician applying vinyl wrap to a car" width="600" height="400" loading="lazy" class="prosig-home-about__img" /></div>
+    <div class="prosig-home-about__content"><p class="prosig-eyebrow">Who We Are</p><h2 id="home-about-heading" class="prosig-heading">A Partner for Your Vehicle and Property Needs</h2>
+      <p class="prosig-text">ProSig Limited brings together vehicle styling and care, lost key programming, car hire, and real estate management. Customers can explore the service that best fits their vehicle or property needs.</p>
+      <p class="prosig-text">Our team focuses on clear communication and practical support, helping customers understand service options and agree on the next steps for their enquiry.</p>
+      <a href="/prosig/about-us/" class="prosig-link-arrow">Learn more about ProSig</a>
+    </div>
+  </div></section>
+
+  <section class="prosig-home-services" aria-labelledby="home-services-heading"><div class="prosig-container">
+    <div class="prosig-section-head prosig-section-head--center"><p class="prosig-eyebrow">What We Offer</p><h2 id="home-services-heading" class="prosig-heading">Vehicle and Property Services</h2><p class="prosig-text prosig-section-head__sub">Explore the services available for your vehicle, your next journey, or your property.</p></div>
+    <div class="prosig-home-services__grid">
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#127912;</div><h3 class="prosig-card__title">Car Wrapping</h3><p class="prosig-card__text">Refresh your vehicle's appearance with a vinyl wrap in a finish that suits you.</p></article>
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#9728;</div><h3 class="prosig-card__title">Car Tints</h3><p class="prosig-card__text">Explore window tint options for your vehicle and preferences.</p></article>
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#10024;</div><h3 class="prosig-card__title">Paint Protection Film (PPF)</h3><p class="prosig-card__text">Ask about clear film coverage to help protect your vehicle's paint.</p></article>
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#128273;</div><h3 class="prosig-card__title">Lost Key Programming</h3><p class="prosig-card__text">Get in touch about programming a replacement key for your vehicle.</p></article>
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#128663;</div><h3 class="prosig-card__title">Car Hire</h3><p class="prosig-card__text">Ask our team about available vehicles and hire details.</p></article>
+      <article class="prosig-card"><div class="prosig-card__icon" aria-hidden="true">&#127968;</div><h3 class="prosig-card__title">Real Estate Management</h3><p class="prosig-card__text">Discuss your residential or commercial property management needs.</p></article>
+    </div>
+    <div class="prosig-home-services__visual"><img src="/assets/images/service-ppf.jpg" alt="Technician applying clear paint protection film to a car" width="1200" height="500" loading="lazy" class="prosig-home-services__img" /></div>
+    <p class="prosig-home-services__more"><a href="/prosig/services/" class="prosig-btn prosig-btn--primary">View All Services</a></p>
+  </div></section>
+
+  <section class="prosig-home-why" aria-labelledby="home-why-heading"><div class="prosig-container prosig-home-why__grid">
+    <div class="prosig-home-why__content"><p class="prosig-eyebrow">Why Choose ProSig</p><h2 id="home-why-heading" class="prosig-heading prosig-heading--light">Thoughtful Service, Clear Communication</h2>
+      <ul class="prosig-home-why__list">
+        <li><strong>Helpful Guidance</strong><span>We explain service options and answer your questions.</span></li>
+        <li><strong>Customer Focus</strong><span>We listen to your vehicle or property needs.</span></li>
+        <li><strong>Careful Work</strong><span>We aim for a dependable service experience.</span></li>
+        <li><strong>Clear Next Steps</strong><span>We discuss availability, requirements, and what happens next.</span></li>
       </ul>
+      <a href="/prosig/why-choose-prosig/" class="prosig-btn prosig-btn--outline-light">Why ProSig</a>
     </div>
-  </section>
+    <div class="prosig-home-why__media"><img src="/assets/images/service-car-tints.jpg" alt="Technician fitting window tint film to a car" width="560" height="420" loading="lazy" class="prosig-home-why__img" /></div>
+  </div></section>
 
-  <!-- ═══════════ ABOUT INTRO ═══════════ -->
-  <section class="prosig-home-about" aria-labelledby="home-about-heading">
-    <div class="prosig-container prosig-home-about__grid">
-      <div class="prosig-home-about__media">
-        <img
-          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/about-fleet-trucks-highway-sunset.jpeg"
-          alt="Commercial fleet trucks on highway"
-          width="600"
-          height="400"
-          loading="lazy"
-          class="prosig-home-about__img"
-        />
-      </div>
-      <div class="prosig-home-about__content">
-        <p class="prosig-eyebrow">Who We Are</p>
-        <h2 id="home-about-heading" class="prosig-heading">Your Trusted Partner in Automotive Security</h2>
-        <p class="prosig-text">
-          Built on many years of experience, ProSig Limited has developed unique, user-friendly tracking solutions that fit different user preferences. We tailor-make our services to match customer needs — from individual vehicle owners to large corporate fleets.
-        </p>
-        <p class="prosig-text">
-          We are a major player in the automotive security sector, with experienced personnel, unmatched credibility, and a service delivery model focused entirely on customer satisfaction.
-        </p>
-        <a href="/prosig/about-us/" class="prosig-link-arrow">Learn more about ProSig</a>
-      </div>
+  <section class="prosig-home-steps" aria-labelledby="home-steps-heading"><div class="prosig-container">
+    <div class="prosig-section-head prosig-section-head--center"><p class="prosig-eyebrow">How It Works</p><h2 id="home-steps-heading" class="prosig-heading">A Simple Way to Get Started</h2></div>
+    <ol class="prosig-home-steps__grid">
+      <li class="prosig-step"><span class="prosig-step__num">01</span><h3 class="prosig-step__title">Choose a Service</h3><p class="prosig-step__text">Explore the service that matches your vehicle, travel, or property needs.</p></li>
+      <li class="prosig-step"><span class="prosig-step__num">02</span><h3 class="prosig-step__title">Share the Details</h3><p class="prosig-step__text">Tell us about your vehicle or property so we can understand your enquiry.</p></li>
+      <li class="prosig-step"><span class="prosig-step__num">03</span><h3 class="prosig-step__title">Confirm Next Steps</h3><p class="prosig-step__text">Our team will discuss availability, requirements, and the way forward.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="prosig-home-tech" aria-label="ProSig services"><div class="prosig-home-tech__bg" style="background-image: url('/assets/images/service-lost-key-programming.jpg');"></div><div class="prosig-home-tech__overlay"></div><div class="prosig-container prosig-home-tech__inner"><p class="prosig-home-tech__quote">Care for your car. Support for your property.</p><p class="prosig-home-tech__cite">ProSig Services</p></div></section>
+
+  <section class="prosig-home-industries" aria-labelledby="home-industries-heading"><div class="prosig-container prosig-home-industries__grid">
+    <div class="prosig-home-industries__content"><p class="prosig-eyebrow">Who We Serve</p><h2 id="home-industries-heading" class="prosig-heading">Services for Drivers, Businesses &amp; Property Owners</h2>
+      <p class="prosig-text">We work with vehicle owners, car hire customers, businesses, and people looking for support with residential or commercial property.</p>
+      <ul class="prosig-home-industries__tags"><li>Vehicle Owners</li><li>Businesses</li><li>Car Hire Customers</li><li>Property Owners</li><li>Residential Properties</li><li>Commercial Properties</li></ul>
+      <a href="/prosig/industries-served/" class="prosig-link-arrow">See who we serve</a>
     </div>
-  </section>
+    <div class="prosig-home-industries__media"><img src="/assets/images/service-real-estate-management.jpg" alt="Residential apartment buildings with shared green space" width="520" height="520" loading="lazy" class="prosig-home-industries__img" /></div>
+  </div></section>
 
-  <!-- ═══════════ SERVICES ═══════════ -->
-  <section class="prosig-home-services" aria-labelledby="home-services-heading">
-    <div class="prosig-container">
-      <div class="prosig-section-head prosig-section-head--center">
-        <p class="prosig-eyebrow">What We Offer</p>
-        <h2 id="home-services-heading" class="prosig-heading">Comprehensive Tracking &amp; Security Solutions</h2>
-        <p class="prosig-text prosig-section-head__sub">
-          From GPS hardware supply to full fleet management — we protect your vehicles, assets, and operations.
-        </p>
-      </div>
-
-      <div class="prosig-home-services__grid">
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">📍</div>
-          <h3 class="prosig-card__title">GPS Vehicle Tracking</h3>
-          <p class="prosig-card__text">Real-time location monitoring for personal and commercial vehicles with live alerts and history playback.</p>
-        </article>
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">🚛</div>
-          <h3 class="prosig-card__title">Fleet Management</h3>
-          <p class="prosig-card__text">End-to-end fleet visibility for corporates and institutions — improve efficiency and reduce operational costs.</p>
-        </article>
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">⛽</div>
-          <h3 class="prosig-card__title">Fuel Monitoring</h3>
-          <p class="prosig-card__text">Real-time fuel level tracking to detect theft, leakage, and unauthorised usage across your fleet.</p>
-        </article>
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">📹</div>
-          <h3 class="prosig-card__title">AI Dashcam Installation</h3>
-          <p class="prosig-card__text">Advanced AI-powered dashcams for driver safety, incident recording, and fleet compliance.</p>
-        </article>
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">🔒</div>
-          <h3 class="prosig-card__title">Alarms &amp; Immobilizers</h3>
-          <p class="prosig-card__text">Protect vehicles against theft with professional alarm systems and remote engine immobilization.</p>
-        </article>
-        <article class="prosig-card">
-          <div class="prosig-card__icon" aria-hidden="true">📦</div>
-          <h3 class="prosig-card__title">Asset Monitoring</h3>
-          <p class="prosig-card__text">Track immobile assets and high-value equipment with reliable GPS hardware and monitoring platforms.</p>
-        </article>
-      </div>
-
-      <div class="prosig-home-services__visual">
-        <img
-          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/home-multi-vehicle-tracking-ecosystem.jpeg"
-          alt="Multi-vehicle GPS tracking ecosystem — cars, motorcycles, buses and trucks"
-          width="1200"
-          height="500"
-          loading="lazy"
-          class="prosig-home-services__img"
-        />
-      </div>
-
-      <p class="prosig-home-services__more">
-        <a href="/prosig/services/" class="prosig-btn prosig-btn--primary">View All Services</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ═══════════ WHY PROSIG ═══════════ -->
-  <section class="prosig-home-why" aria-labelledby="home-why-heading">
-    <div class="prosig-container prosig-home-why__grid">
-      <div class="prosig-home-why__content">
-        <p class="prosig-eyebrow">Why Choose ProSig</p>
-        <h2 id="home-why-heading" class="prosig-heading prosig-heading--light">Experience You Can Trust, Technology You Can Rely On</h2>
-        <ul class="prosig-home-why__list">
-          <li>
-            <strong>Experienced Team</strong>
-            <span>Skilled personnel with deep expertise in automotive security and telematics.</span>
-          </li>
-          <li>
-            <strong>User-Friendly Systems</strong>
-            <span>Intuitive platforms designed for every client — from individuals to large institutions.</span>
-          </li>
-          <li>
-            <strong>Tailored Solutions</strong>
-            <span>We customise every installation to your preferences and operational needs.</span>
-          </li>
-          <li>
-            <strong>Integrity &amp; Privacy</strong>
-            <span>Customer discreetness and data privacy are strictly upheld in everything we do.</span>
-          </li>
-        </ul>
-        <a href="/prosig/why-choose-prosig/" class="prosig-btn prosig-btn--outline-light">Why ProSig</a>
-      </div>
-      <div class="prosig-home-why__media">
-        <img
-          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/home-logistics-tracking-smartphone-hub.jpeg"
-          alt="GPS tracking connected across multiple vehicle types via smartphone"
-          width="560"
-          height="420"
-          loading="lazy"
-          class="prosig-home-why__img"
-        />
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ HOW IT WORKS ═══════════ -->
-  <section class="prosig-home-steps" aria-labelledby="home-steps-heading">
-    <div class="prosig-container">
-      <div class="prosig-section-head prosig-section-head--center">
-        <p class="prosig-eyebrow">How It Works</p>
-        <h2 id="home-steps-heading" class="prosig-heading">Simple Process, Powerful Results</h2>
-      </div>
-      <ol class="prosig-home-steps__grid">
-        <li class="prosig-step">
-          <span class="prosig-step__num">01</span>
-          <h3 class="prosig-step__title">Consult &amp; Assess</h3>
-          <p class="prosig-step__text">Tell us about your vehicles, assets, or fleet. We recommend the right tracking and security solution.</p>
-        </li>
-        <li class="prosig-step">
-          <span class="prosig-step__num">02</span>
-          <h3 class="prosig-step__title">Install &amp; Configure</h3>
-          <p class="prosig-step__text">Our technicians professionally install GPS devices, dashcams, alarms, or fleet hardware on-site.</p>
-        </li>
-        <li class="prosig-step">
-          <span class="prosig-step__num">03</span>
-          <h3 class="prosig-step__title">Track &amp; Manage</h3>
-          <p class="prosig-step__text">Monitor in real time from your phone or desktop — with alerts, reports, and full fleet control.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ═══════════ TECH BANNER ═══════════ -->
-  <section class="prosig-home-tech" aria-hidden="true">
-    <div class="prosig-home-tech__bg" style="background-image: url('https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/home-hero-highway-connected-fleet-iot.jpeg');"></div>
-    <div class="prosig-home-tech__overlay"></div>
-    <div class="prosig-container prosig-home-tech__inner">
-      <p class="prosig-home-tech__quote">
-        "To become a trusted technology partner for smarter, safer and more connected automotive security and management across Africa."
-      </p>
-      <p class="prosig-home-tech__cite">— ProSig Vision</p>
-    </div>
-  </section>
-
-  <!-- ═══════════ INDUSTRIES ═══════════ -->
-  <section class="prosig-home-industries" aria-labelledby="home-industries-heading">
-    <div class="prosig-container prosig-home-industries__grid">
-      <div class="prosig-home-industries__content">
-        <p class="prosig-eyebrow">Industries We Serve</p>
-        <h2 id="home-industries-heading" class="prosig-heading">Solutions for Every Sector</h2>
-        <p class="prosig-text">
-          We support transport &amp; logistics companies, construction firms, security organisations, government institutions, schools, agricultural businesses, SMEs, and individual vehicle owners.
-        </p>
-        <ul class="prosig-home-industries__tags">
-          <li>Transport &amp; Logistics</li>
-          <li>Construction</li>
-          <li>Security Firms</li>
-          <li>Government</li>
-          <li>Agriculture</li>
-          <li>Education</li>
-          <li>SMEs</li>
-          <li>Private Vehicles</li>
-        </ul>
-        <a href="/prosig/industries-served/" class="prosig-link-arrow">See all industries</a>
-      </div>
-      <div class="prosig-home-industries__media">
-        <img
-          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/industries-applications-sectors-wheel.jpeg"
-          alt="GPS tracking applications across fleet, private vehicles, agriculture, motorcycles and construction"
-          width="520"
-          height="520"
-          loading="lazy"
-          class="prosig-home-industries__img"
-        />
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ CTA ═══════════ -->
-  <section class="prosig-home-cta" aria-labelledby="home-cta-heading">
-    <div class="prosig-container prosig-home-cta__grid">
-      <div class="prosig-home-cta__content">
-        <h2 id="home-cta-heading" class="prosig-heading prosig-heading--light">Ready to Protect Your Fleet?</h2>
-        <p class="prosig-text prosig-text--light">
-          Get a tailored quote for GPS tracking, fleet management, or automotive security. Our team responds promptly to every enquiry.
-        </p>
-        <div class="prosig-home-cta__actions">
-          <a href="/prosig/contact-us/" class="prosig-btn prosig-btn--primary">Contact Us Today</a>
-          <a href="tel:+254711855558" class="prosig-btn prosig-btn--ghost">+254 711 855 558</a>
-        </div>
-      </div>
-      <div class="prosig-home-cta__media">
-        <img
-          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/service-multi-device-vehicle-tracking-dashboard.jpeg"
-          alt="Vehicle tracking dashboard on desktop, tablet and mobile devices"
-          width="560"
-          height="380"
-          loading="lazy"
-          class="prosig-home-cta__img"
-        />
-      </div>
-    </div>
-  </section>
-
+  <section class="prosig-home-cta" aria-labelledby="home-cta-heading"><div class="prosig-container prosig-home-cta__grid">
+    <div class="prosig-home-cta__content"><h2 id="home-cta-heading" class="prosig-heading prosig-heading--light">Ready to Get Started?</h2><p class="prosig-text prosig-text--light">Tell us about your car or property service enquiry and our team will help you with the next step.</p><div class="prosig-home-cta__actions"><a href="/prosig/contact-us/" class="prosig-btn prosig-btn--primary">Contact Us Today</a><a href="tel:+254711855558" class="prosig-btn prosig-btn--ghost">+254 711 855 558</a></div></div>
+    <div class="prosig-home-cta__media"><img src="/assets/images/service-car-hire.jpg" alt="Man standing beside a car on a street in Accra" width="560" height="380" loading="lazy" class="prosig-home-cta__img" /></div>
+  </div></section>
 </div>
 
 <style>
@@ -518,6 +292,56 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    opacity: 0;
+    transform: translateX(1%) scale(1.025);
+    transition: opacity 900ms ease-in-out, transform 7s ease;
+    pointer-events: none;
+  }
+
+  .prosig-home-hero__bg[data-active="true"] {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+
+  .prosig-home-hero__controls {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 28px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    pointer-events: none;
+  }
+
+  .prosig-home-hero__control {
+    width: 34px;
+    height: 5px;
+    padding: 0;
+    border: 0;
+    border-radius: 99px;
+    background: rgba(255,255,255,0.55);
+    cursor: pointer;
+    pointer-events: auto;
+    transition: width 250ms ease, background-color 250ms ease;
+  }
+
+  .prosig-home-hero__control[aria-pressed="true"] {
+    width: 54px;
+    background: var(--prosig-cyan);
+  }
+
+  .prosig-home-hero__control:focus-visible {
+    outline: 2px solid var(--prosig-white);
+    outline-offset: 5px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .prosig-home-hero__bg,
+    .prosig-home-hero__control {
+      transition: none;
+    }
   }
 
   .prosig-home-hero__overlay {
@@ -879,6 +703,7 @@
   /* ── CTA ── */
   .prosig-home-cta {
     padding: 80px 0;
+    margin-bottom: 24px;
     background: linear-gradient(135deg, #021a6e 0%, var(--prosig-navy) 100%);
   }
 
@@ -920,6 +745,7 @@
   @media (max-width: 600px) {
     .prosig-home-hero { min-height: 480px; padding: 80px 0 60px; }
     .prosig-home-hero__inner { padding: 0 16px; }
+    .prosig-home-hero__controls { bottom: 18px; }
     .prosig-home-services__grid { grid-template-columns: 1fr; }
     .prosig-home-trust__grid { grid-template-columns: 1fr 1fr; gap: 16px; }
     .prosig-home-about,
