@@ -1,0 +1,486 @@
+<!--
+  ProSig Custom Header — Vintech Theme
+  =====================================
+  HOW TO INSTALL:
+  1. Vintech → Templates → Add New (or edit existing Header)
+  2. Set Template Type to "Header"
+  3. Edit with Elementor → add one "HTML" widget (full width)
+  4. Paste this entire file into the HTML widget
+  5. Vintech → Theme Options → Header → select this template
+  Dev site base: https://drwashlaundromats.co.ke/prosig/
+  At client go-live: find-replace "/prosig" with "" if WP moves to domain root.
+-->
+
+<header class="prosig-header" id="prosig-header" role="banner">
+  <div class="prosig-header__bar">
+    <div class="prosig-header__container">
+
+      <a class="prosig-header__brand" href="/prosig/" aria-label="ProSig Limited — Home">
+        <img
+          class="prosig-header__logo"
+          src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/prosig-logo-header.png"
+          alt="ProSig Limited"
+          width="148"
+          height="48"
+        />
+      </a>
+
+      <button
+        class="prosig-header__toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="prosig-header-nav"
+      >
+        <span class="prosig-header__toggle-bar"></span>
+        <span class="prosig-header__toggle-bar"></span>
+        <span class="prosig-header__toggle-bar"></span>
+      </button>
+
+      <nav class="prosig-header__nav" id="prosig-header-nav" aria-label="Main navigation">
+        <ul class="prosig-header__menu">
+          <li><a href="/prosig/" class="prosig-header__link">Home</a></li>
+          <li><a href="/prosig/about-us/" class="prosig-header__link">About Us</a></li>
+          <li><a href="/prosig/services/" class="prosig-header__link">Services</a></li>
+          <li><a href="/prosig/industries-served/" class="prosig-header__link">Industries</a></li>
+          <li><a href="/prosig/why-choose-prosig/" class="prosig-header__link">Why ProSig</a></li>
+          <li><a href="/prosig/faqs/" class="prosig-header__link">FAQs</a></li>
+          <li><a href="/prosig/contact-us/" class="prosig-header__link">Contact</a></li>
+        </ul>
+
+        <a href="/prosig/contact-us/" class="prosig-header__cta">Get a Quote</a>
+      </nav>
+
+    </div>
+  </div>
+</header>
+
+<style>
+  /* ── Reset Elementor / theme overrides inside header ── */
+  .prosig-header,
+  .prosig-header *,
+  .prosig-header *::before,
+  .prosig-header *::after {
+    box-sizing: border-box;
+  }
+
+  .elementor-widget-html .prosig-header,
+  .elementor-element .prosig-header {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Full-bleed: kill Vintech / Elementor / Bootstrap side gutters around header */
+  #pxl-header-elementor:has(.prosig-header),
+  #pxl-header-elementor:has(.prosig-header) .pxl-header-elementor-main,
+  #pxl-header-elementor:has(.prosig-header) .pxl-header-elementor-sticky,
+  #pxl-header-elementor:has(.prosig-header) .pxl-header-content,
+  #pxl-header-elementor:has(.prosig-header) .row,
+  #pxl-header-elementor:has(.prosig-header) [class*="col-"],
+  #pxl-header-elementor:has(.prosig-header) .elementor,
+  #pxl-header-elementor:has(.prosig-header) .e-con,
+  #pxl-header-elementor:has(.prosig-header) .elementor-widget-html,
+  #pxl-header-elementor:has(.prosig-header) .elementor-widget-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    overflow: visible !important;
+  }
+
+  html:has(.prosig-header) {
+    overflow-x: clip;
+  }
+
+  /* ── ProSig brand tokens ── */
+  .prosig-header {
+    --prosig-navy:       #011054;
+    --prosig-blue:       #0434FC;
+    --prosig-mid-blue:   #0464AC;
+    --prosig-cyan:       #04CCDC;
+    --prosig-gray:       #8C8C8C;
+    --prosig-text:       #1a1a2e;
+    --prosig-white:      #ffffff;
+    --prosig-header-h:   72px;
+    --prosig-transition: 0.3s ease;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    max-width: 100%;
+    font-family: inherit;
+    line-height: 1.4;
+  }
+
+  /* White bar spans full viewport (same bleed pattern as home hero) */
+  .prosig-header__bar {
+    position: relative;
+    left: 50%;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: -50vw;
+    background: var(--prosig-white);
+    border-bottom: 1px solid rgba(1, 16, 84, 0.08);
+    transition: box-shadow var(--prosig-transition), background var(--prosig-transition);
+  }
+
+  /* Sticky scrolled state */
+  .prosig-header.is-scrolled .prosig-header__bar {
+    box-shadow: 0 4px 24px rgba(1, 16, 84, 0.12);
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .prosig-header__container {
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    min-height: var(--prosig-header-h);
+    height: var(--prosig-header-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: relative;
+  }
+
+  /* Logo */
+  .prosig-header__brand {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: calc(100% - 52px);
+    text-decoration: none;
+    line-height: 0;
+    z-index: 2;
+  }
+
+  .prosig-header__logo {
+    height: 44px !important;
+    width: auto !important;
+    max-width: 150px !important;
+    min-height: 0 !important;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* Nav */
+  .prosig-header__nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+  }
+
+  .prosig-header__menu {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .prosig-header__link {
+    display: block;
+    padding: 8px 14px;
+    color: var(--prosig-text);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: color var(--prosig-transition), background var(--prosig-transition);
+    white-space: nowrap;
+  }
+
+  .prosig-header__link:hover,
+  .prosig-header__link:focus-visible {
+    color: var(--prosig-blue);
+    background: rgba(4, 52, 252, 0.06);
+    outline: none;
+  }
+
+  .prosig-header__link.is-active {
+    color: var(--prosig-blue);
+    font-weight: 600;
+  }
+
+  /* CTA button */
+  .prosig-header__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 12px;
+    padding: 10px 22px;
+    background: var(--prosig-blue);
+    color: var(--prosig-white) !important;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background var(--prosig-transition), transform 0.15s ease, box-shadow var(--prosig-transition);
+    box-shadow: 0 2px 8px rgba(4, 52, 252, 0.25);
+  }
+
+  .prosig-header__cta:hover,
+  .prosig-header__cta:focus-visible {
+    background: var(--prosig-navy);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(1, 16, 84, 0.3);
+    outline: none;
+  }
+
+  /* Hamburger toggle — hidden on desktop */
+  .prosig-header__toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background var(--prosig-transition);
+    flex: 0 0 44px;
+    z-index: 10002;
+    position: relative;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .prosig-header__toggle:hover,
+  .prosig-header__toggle:focus-visible {
+    background: rgba(4, 52, 252, 0.08);
+    outline: none;
+  }
+
+  .prosig-header__toggle-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--prosig-navy);
+    border-radius: 2px;
+    transition: transform var(--prosig-transition), opacity var(--prosig-transition);
+    margin: 0 auto;
+  }
+
+  /* Open state — X icon */
+  .prosig-header.is-open .prosig-header__toggle-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .prosig-header.is-open .prosig-header__toggle-bar:nth-child(2) {
+    opacity: 0;
+  }
+  .prosig-header.is-open .prosig-header__toggle-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* ── Tablet & Mobile ── */
+  @media (max-width: 1100px) {
+    .prosig-header {
+      --prosig-header-h: 64px;
+    }
+
+    .prosig-header__container {
+      padding: 0 16px;
+      gap: 12px;
+    }
+
+    .prosig-header__brand {
+      max-width: calc(100% - 52px);
+    }
+
+    .prosig-header__logo {
+      height: 38px !important;
+      max-width: 130px !important;
+    }
+
+    .prosig-header__toggle {
+      display: flex !important;
+      margin-left: auto;
+    }
+
+    .prosig-header__nav {
+      display: none;
+      position: fixed;
+      top: var(--prosig-header-h);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      background: var(--prosig-white);
+      padding: 12px 16px 32px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      z-index: 10001;
+      margin-left: 0;
+      box-shadow: none;
+      border-top: 1px solid rgba(1, 16, 84, 0.08);
+    }
+
+    .prosig-header.is-open .prosig-header__nav {
+      display: flex;
+      animation: prosigSlideIn 0.28s ease;
+    }
+
+    /* Dim background when menu is open */
+    .prosig-header.is-open::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      top: var(--prosig-header-h);
+      background: rgba(1, 16, 84, 0.35);
+      z-index: 10000;
+    }
+
+    .prosig-header__menu {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 2px;
+      width: 100%;
+    }
+
+    .prosig-header__link {
+      padding: 14px 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      white-space: normal;
+    }
+
+    .prosig-header__cta {
+      margin: 12px 0 0;
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 16px;
+      border-radius: 8px;
+      width: 100%;
+    }
+  }
+
+  @keyframes prosigSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .prosig-header {
+      --prosig-header-h: 60px;
+    }
+
+    .prosig-header__logo {
+      height: 34px !important;
+      max-width: 118px !important;
+    }
+
+    .prosig-header__container {
+      padding: 0 14px;
+    }
+  }
+
+  /* Desktop-only: restore taller header */
+  @media (min-width: 1101px) {
+    .prosig-header {
+      --prosig-header-h: 80px;
+    }
+
+    .prosig-header__logo {
+      height: 48px !important;
+      max-width: 160px !important;
+    }
+
+    .prosig-header__container {
+      padding: 0 24px;
+      gap: 32px;
+    }
+  }
+
+  /* Prevent body scroll when mobile menu is open */
+  body.prosig-menu-open {
+    overflow: hidden;
+  }
+</style>
+
+<script>
+(function () {
+  var header = document.getElementById('prosig-header');
+  if (!header) return;
+
+  var toggle = header.querySelector('.prosig-header__toggle');
+  var nav    = header.querySelector('.prosig-header__nav');
+  var links  = header.querySelectorAll('.prosig-header__link');
+
+  /* ── Sticky scroll shadow ── */
+  function onScroll() {
+    header.classList.toggle('is-scrolled', window.scrollY > 10);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── Active link highlight ── */
+  var path = window.location.pathname.replace(/\/$/, '') || '/';
+  links.forEach(function (link) {
+    var href = link.getAttribute('href').replace(/\/$/, '') || '/';
+    if (href === path) link.classList.add('is-active');
+  });
+
+  /* ── Mobile menu toggle ── */
+  function openMenu() {
+    header.classList.add('is-open');
+    document.body.classList.add('prosig-menu-open');
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-label', 'Close menu');
+  }
+
+  function closeMenu() {
+    header.classList.remove('is-open');
+    document.body.classList.remove('prosig-menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+  }
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    header.classList.contains('is-open') ? closeMenu() : openMenu();
+  });
+
+  /* Close when tapping the dimmed backdrop */
+  header.addEventListener('click', function (e) {
+    if (header.classList.contains('is-open') && e.target === header) {
+      closeMenu();
+    }
+  });
+
+  /* Close on link click */
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', closeMenu);
+  });
+
+  /* Close on Escape key */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  /* Close when resizing to desktop */
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1100) closeMenu();
+  });
+})();
+</script>

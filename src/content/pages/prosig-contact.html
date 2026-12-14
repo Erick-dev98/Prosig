@@ -1,0 +1,698 @@
+<!--
+  ProSig — Contact Us Page
+  ========================
+  INSTALL:
+  1. Pages → Add New → Title: "Contact Us" (slug: contact-us)
+  2. Page Options → Page Title → **Disable**
+  3. Page Options → Header/Footer → **Inherit**
+  4. Edit with Elementor → Full Width section → HTML widget (0 padding)
+  5. Paste this entire file → Publish
+
+  FORM: Opens the visitor's mail app (mailto) — no SMTP yet.
+  Dev: https://drwashlaundromats.co.ke/prosig/contact-us/
+-->
+
+<div class="prosig-page prosig-page--contact">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="prosig-contact-hero" aria-label="Contact ProSig">
+    <div class="prosig-contact-hero__bg" style="background-image: url('https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/about-fleet-trucks-highway-sunset.jpeg');"></div>
+    <div class="prosig-contact-hero__overlay"></div>
+    <div class="prosig-contact-hero__inner">
+      <p class="prosig-contact-hero__eyebrow">Contact Us</p>
+      <h1 class="prosig-contact-hero__title">Get in Touch With ProSig</h1>
+      <p class="prosig-contact-hero__text">
+        Request a quote, ask about our GPS tracking and fleet management services, or speak with our team — we respond promptly to every enquiry.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT DETAILS STRIP ═══════════ -->
+  <section class="prosig-contact-strip" aria-label="Contact details">
+    <div class="prosig-container">
+      <ul class="prosig-contact-strip__grid">
+        <li class="prosig-contact-strip__item">
+          <span class="prosig-contact-strip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21C12 21 19 14.5 19 9.5C19 6.5 16.5 4 12 4C7.5 4 5 6.5 5 9.5C5 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.75"/></svg>
+          </span>
+          <strong class="prosig-contact-strip__label">Visit Us</strong>
+          <span class="prosig-contact-strip__value">View Park Towers, University Way, Nairobi, Kenya</span>
+          <a class="prosig-contact-strip__link" href="https://www.google.com/maps/search/?api=1&amp;query=View+Park+Towers+University+Way+Nairobi+Kenya" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+        </li>
+        <li class="prosig-contact-strip__item">
+          <span class="prosig-contact-strip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 4H9L11 9L8.5 10.5C9.6 13.1 11.9 15.4 14.5 16.5L16 14L21 16V20C21 20.6 20.6 21 20 21C10.6 21 3 13.4 3 4C3 3.4 3.4 3 4 3H5Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+          </span>
+          <strong class="prosig-contact-strip__label">Call Us</strong>
+          <a class="prosig-contact-strip__value prosig-contact-strip__value--link" href="tel:+254711855558">+254 711 855 558</a>
+          <a class="prosig-contact-strip__link" href="tel:+254733618899">+254 733 618 899</a>
+        </li>
+        <li class="prosig-contact-strip__item">
+          <span class="prosig-contact-strip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.75"/><path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+          </span>
+          <strong class="prosig-contact-strip__label">Email Us</strong>
+          <a class="prosig-contact-strip__value prosig-contact-strip__value--link" href="mailto:info@prosig.co.ke">info@prosig.co.ke</a>
+          <span class="prosig-contact-strip__meta">P.O. Box 1253-00515, Nairobi</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══════════ FORM + SIDEBAR ═══════════ -->
+  <section class="prosig-contact-main" aria-labelledby="contact-form-heading">
+    <div class="prosig-container prosig-contact-main__grid">
+
+      <div class="prosig-contact-form-wrap">
+        <p class="prosig-eyebrow">Send a Message</p>
+        <h2 id="contact-form-heading" class="prosig-heading">Request a Quote or Enquiry</h2>
+        <!-- <p class="prosig-text prosig-contact-form__note">
+          Fill in the form below and click <strong>Send Message</strong> — your email app will open with a pre-filled message to <a href="mailto:info@prosig.co.ke">info@prosig.co.ke</a>. Review and send from there.
+        </p> -->
+
+        <form class="prosig-contact-form" id="prosig-contact-form" novalidate>
+          <div class="prosig-contact-form__row">
+            <div class="prosig-contact-form__field">
+              <label class="prosig-contact-form__label" for="prosig-contact-name">Full Name <span aria-hidden="true">*</span></label>
+              <input class="prosig-contact-form__input" type="text" id="prosig-contact-name" name="name" required autocomplete="name" placeholder="Your full name">
+            </div>
+            <div class="prosig-contact-form__field">
+              <label class="prosig-contact-form__label" for="prosig-contact-email">Email Address <span aria-hidden="true">*</span></label>
+              <input class="prosig-contact-form__input" type="email" id="prosig-contact-email" name="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="prosig-contact-form__row">
+            <div class="prosig-contact-form__field">
+              <label class="prosig-contact-form__label" for="prosig-contact-phone">Phone Number</label>
+              <input class="prosig-contact-form__input" type="tel" id="prosig-contact-phone" name="phone" autocomplete="tel" placeholder="+254 7XX XXX XXX">
+            </div>
+            <div class="prosig-contact-form__field">
+              <label class="prosig-contact-form__label" for="prosig-contact-subject">Subject <span aria-hidden="true">*</span></label>
+              <select class="prosig-contact-form__input prosig-contact-form__select" id="prosig-contact-subject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="Request a Quote">Request a Quote</option>
+                <option value="GPS Vehicle Tracking">GPS Vehicle Tracking</option>
+                <option value="Fleet Management">Fleet Management</option>
+                <option value="Fuel Monitoring">Fuel Monitoring</option>
+                <option value="AI Dashcam / Alarms">AI Dashcam / Alarms</option>
+                <option value="B2B GPS Supply">B2B GPS Supply</option>
+                <option value="General Enquiry">General Enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="prosig-contact-form__field">
+            <label class="prosig-contact-form__label" for="prosig-contact-message">Your Message <span aria-hidden="true">*</span></label>
+            <textarea class="prosig-contact-form__input prosig-contact-form__textarea" id="prosig-contact-message" name="message" rows="6" required placeholder="Tell us about your vehicles, fleet size, or what you need…"></textarea>
+          </div>
+
+          <button class="prosig-btn prosig-btn--primary prosig-contact-form__submit" type="submit">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <aside class="prosig-contact-aside" aria-label="Why contact ProSig">
+        <div class="prosig-contact-aside__card">
+          <img
+            src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/about-mobile-gps-map-navigation.jpeg"
+            alt="Mobile GPS map navigation"
+            width="400"
+            height="280"
+            loading="lazy"
+            class="prosig-contact-aside__img"
+          />
+          <h3 class="prosig-contact-aside__title">We're Here to Help</h3>
+          <p class="prosig-contact-aside__text">
+            Whether you need tracking for one vehicle or a full fleet rollout, our team will recommend the right hardware, platform, and installation plan.
+          </p>
+          <ul class="prosig-contact-aside__list">
+            <li>Tailored GPS &amp; fleet solutions</li>
+            <li>Professional on-site installation</li>
+            <li>B2B supply for institutions</li>
+          </ul>
+        </div>
+
+        <div class="prosig-contact-aside__visual">
+          <img
+            src="https://drwashlaundromats.co.ke/prosig/wp-content/uploads/2026/08/service-satellite-truck-realtime-tracking.jpeg"
+            alt="Real-time satellite GPS tracking for commercial trucks"
+            width="400"
+            height="260"
+            loading="lazy"
+            class="prosig-contact-aside__img prosig-contact-aside__img--secondary"
+          />
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+</div>
+
+<style>
+  .prosig-page,
+  .prosig-page *,
+  .prosig-page *::before,
+  .prosig-page *::after {
+    box-sizing: border-box;
+  }
+
+  .elementor-widget-html .prosig-page,
+  .elementor-element .prosig-page {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .prosig-page--contact {
+    --prosig-navy:   #011054;
+    --prosig-blue:   #0434FC;
+    --prosig-cyan:   #04CCDC;
+    --prosig-text:   #1a1a2e;
+    --prosig-muted:  #5a5a72;
+    --prosig-white:  #ffffff;
+    --prosig-bg:     #f5f8ff;
+    --prosig-radius: 10px;
+    font-family: inherit;
+    line-height: 1.6;
+    color: var(--prosig-text);
+    overflow-x: visible;
+    width: 100%;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  #pxl-wapper:has(.prosig-page--contact),
+  #pxl-main:has(.prosig-page--contact),
+  .elementor:has(.prosig-page--contact),
+  .e-con:has(.prosig-page--contact),
+  .elementor-widget-html:has(.prosig-page--contact),
+  .elementor-element:has(.prosig-page--contact) {
+    overflow: visible !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  #pxl-main:has(.prosig-page--contact) {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .elementor:has(.prosig-page--contact) > .e-con:first-child,
+  .elementor:has(.prosig-page--contact) > .elementor-section:first-child,
+  .e-con:has(> .elementor-widget-html .prosig-page--contact),
+  .elementor-widget-html:has(.prosig-page--contact) {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .prosig-contact-hero { margin-top: 0 !important; }
+
+  html:has(.prosig-page--contact) {
+    overflow-x: clip;
+  }
+
+  .prosig-container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+  }
+
+  .prosig-eyebrow {
+    display: inline-block;
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--prosig-blue);
+  }
+
+  .prosig-heading {
+    margin: 0 0 16px;
+    font-size: clamp(1.75rem, 4vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--prosig-navy);
+  }
+
+  .prosig-text {
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--prosig-muted);
+  }
+
+  .prosig-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 2px solid transparent;
+    transition: background 0.25s, color 0.25s, transform 0.15s;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: inherit;
+  }
+
+  .prosig-btn--primary {
+    background: var(--prosig-blue);
+    color: var(--prosig-white) !important;
+    box-shadow: 0 4px 16px rgba(4, 52, 252, 0.3);
+  }
+  .prosig-btn--primary:hover { background: var(--prosig-navy); transform: translateY(-1px); }
+
+  .prosig-page img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+  }
+
+  .prosig-page a:not(.prosig-btn):not(.prosig-contact-strip__value--link):not(.prosig-contact-strip__link) {
+    color: var(--prosig-blue);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .prosig-page a:not(.prosig-btn):hover {
+    text-decoration: underline;
+  }
+
+  /* ── HERO ── */
+  .prosig-contact-hero {
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    padding: 100px 0 72px;
+    isolation: isolate;
+  }
+
+  .prosig-contact-hero__bg,
+  .prosig-contact-hero__overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: -50vw;
+    z-index: 0;
+  }
+
+  .prosig-contact-hero__bg {
+    background-size: cover;
+    background-position: center;
+  }
+
+  .prosig-contact-hero__overlay {
+    background: linear-gradient(105deg, rgba(1,16,84,0.92) 0%, rgba(1,16,84,0.78) 50%, rgba(1,16,84,0.5) 100%);
+    pointer-events: none;
+  }
+
+  .prosig-contact-hero__inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .prosig-contact-hero__eyebrow {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--prosig-cyan);
+  }
+
+  .prosig-contact-hero__title {
+    margin: 0 0 18px;
+    max-width: 640px;
+    font-size: clamp(1.9rem, 4.5vw, 2.85rem);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--prosig-white);
+  }
+
+  .prosig-contact-hero__text {
+    margin: 0;
+    max-width: 580px;
+    font-size: 17px;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.88);
+  }
+
+  /* ── CONTACT STRIP ── */
+  .prosig-contact-strip {
+    padding: 40px 0;
+    background: var(--prosig-white);
+    border-bottom: 1px solid rgba(1,16,84,0.08);
+  }
+
+  .prosig-contact-strip__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .prosig-contact-strip__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 16px;
+    background: var(--prosig-bg);
+    border-radius: var(--prosig-radius);
+    border: 1px solid rgba(1,16,84,0.06);
+  }
+
+  .prosig-contact-strip__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: rgba(4, 52, 252, 0.08);
+    color: var(--prosig-blue);
+  }
+
+  .prosig-contact-strip__icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .prosig-contact-strip__label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--prosig-navy);
+  }
+
+  .prosig-contact-strip__value {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--prosig-muted);
+  }
+
+  .prosig-contact-strip__value--link {
+    color: var(--prosig-blue);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .prosig-contact-strip__value--link:hover {
+    text-decoration: underline;
+  }
+
+  .prosig-contact-strip__link,
+  .prosig-contact-strip__meta {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--prosig-blue);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .prosig-contact-strip__meta {
+    color: var(--prosig-muted);
+    font-weight: 400;
+  }
+
+  .prosig-contact-strip__link:hover {
+    text-decoration: underline;
+  }
+
+  /* ── FORM ── */
+  .prosig-contact-main {
+    padding: 80px 0;
+    background: var(--prosig-bg);
+  }
+
+  .prosig-contact-main__grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .prosig-contact-form-wrap {
+    background: var(--prosig-white);
+    border-radius: var(--prosig-radius);
+    padding: 36px 32px;
+    border: 1px solid rgba(1,16,84,0.06);
+    box-shadow: 0 12px 40px rgba(1,16,84,0.06);
+  }
+
+  .prosig-contact-form__note {
+    margin-bottom: 28px;
+    font-size: 14px;
+    padding: 14px 16px;
+    background: var(--prosig-bg);
+    border-radius: 8px;
+    border-left: 3px solid var(--prosig-cyan);
+  }
+
+  .prosig-contact-form__note strong {
+    color: var(--prosig-navy);
+  }
+
+  .prosig-contact-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .prosig-contact-form__field {
+    margin-bottom: 18px;
+  }
+
+  .prosig-contact-form__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--prosig-navy);
+  }
+
+  .prosig-contact-form__label span {
+    color: var(--prosig-blue);
+  }
+
+  .prosig-contact-form__input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    line-height: 1.4;
+    color: var(--prosig-text);
+    background: var(--prosig-white);
+    border: 1px solid rgba(1,16,84,0.15);
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .prosig-contact-form__input:focus {
+    outline: none;
+    border-color: var(--prosig-blue);
+    box-shadow: 0 0 0 3px rgba(4, 52, 252, 0.12);
+  }
+
+  .prosig-contact-form__input:invalid:not(:placeholder-shown) {
+    border-color: #d93025;
+  }
+
+  .prosig-contact-form__select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23011054' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+    cursor: pointer;
+  }
+
+  .prosig-contact-form__textarea {
+    resize: vertical;
+    min-height: 140px;
+  }
+
+  .prosig-contact-form__submit {
+    width: 100%;
+    margin-top: 8px;
+    border: none;
+  }
+
+  /* ── ASIDE ── */
+  .prosig-contact-aside__card {
+    background: var(--prosig-white);
+    border-radius: var(--prosig-radius);
+    padding: 24px;
+    border: 1px solid rgba(1,16,84,0.06);
+    margin-bottom: 20px;
+  }
+
+  .prosig-contact-aside__img {
+    width: 100% !important;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    object-fit: cover;
+    aspect-ratio: 4/3;
+  }
+
+  .prosig-contact-aside__img--secondary {
+    aspect-ratio: 16/10;
+    margin-bottom: 0;
+  }
+
+  .prosig-contact-aside__title {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--prosig-navy);
+  }
+
+  .prosig-contact-aside__text {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--prosig-muted);
+  }
+
+  .prosig-contact-aside__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .prosig-contact-aside__list li {
+    position: relative;
+    padding: 6px 0 6px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--prosig-navy);
+  }
+
+  .prosig-contact-aside__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--prosig-cyan);
+  }
+
+  .prosig-contact-aside__visual {
+    border-radius: var(--prosig-radius);
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(1,16,84,0.1);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .prosig-contact-main__grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .prosig-contact-aside {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .prosig-contact-aside__card {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .prosig-contact-strip__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .prosig-contact-form__row {
+      grid-template-columns: 1fr;
+    }
+
+    .prosig-contact-aside {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .prosig-contact-hero {
+      min-height: 340px;
+      padding: 80px 0 56px;
+    }
+
+    .prosig-contact-hero__inner,
+    .prosig-container {
+      padding: 0 16px;
+    }
+
+    .prosig-contact-main {
+      padding: 56px 0;
+    }
+
+    .prosig-contact-form-wrap {
+      padding: 24px 18px;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  var form = document.getElementById('prosig-contact-form');
+  if (!form) return;
+
+  var TO_EMAIL = 'info@prosig.co.ke';
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    var name    = form.querySelector('[name="name"]').value.trim();
+    var email   = form.querySelector('[name="email"]').value.trim();
+    var phone   = form.querySelector('[name="phone"]').value.trim();
+    var subject = form.querySelector('[name="subject"]').value.trim();
+    var message = form.querySelector('[name="message"]').value.trim();
+
+    var mailSubject = 'ProSig Website: ' + subject;
+    var body = 'Name: ' + name + '\n'
+      + 'Email: ' + email + '\n'
+      + 'Phone: ' + (phone || 'Not provided') + '\n\n'
+      + '--- Message ---\n\n'
+      + message;
+
+    var mailto = 'mailto:' + TO_EMAIL
+      + '?subject=' + encodeURIComponent(mailSubject)
+      + '&body=' + encodeURIComponent(body);
+
+    /* Open default mail app */
+    window.location.href = mailto;
+  });
+})();
+</script>
