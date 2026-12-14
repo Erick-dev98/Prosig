@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Rubik } from "next/font/google";
 import { Footer, Header } from "@/components/SharedMarkup";
+import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         {children}
         <Footer />
+        <WhatsAppWidget />
       </body>
     </html>
   );
